@@ -1,0 +1,28 @@
+{
+  "project": "Dino Town",
+  "version": "1.0-prototype",
+  "architecture": {
+    "levels": ["S", "0", "1", "2", "3", "4", "5", "6"],
+    "units_per_level": 18,
+    "stages_per_unit": 8,
+    "reserved_levels": ["7", "8", "9"]
+  },
+  "stage_loop": [
+    {"stage":1,"name":"词汇句型输入","game_types":["listen_tap","picture_intro"]},
+    {"stage":2,"name":"词汇句型输入强化","game_types":["find_picture","picture_choice"]},
+    {"stage":3,"name":"情景对话输出","game_types":["role_play","tap_to_speak"]},
+    {"stage":4,"name":"自然拼读巩固","game_types":["sound_match","letter_sound"]},
+    {"stage":5,"name":"词句拓展升级","game_types":["matching","flip_cards"]},
+    {"stage":6,"name":"词句拓展升级/迁移运用","game_types":["drag_drop","whack_a_mole"]},
+    {"stage":7,"name":"深度阅读理解","game_types":["story_listen","picture_sequence"]},
+    {"stage":8,"name":"综合嘉年华","game_types":["mixed_challenge","reward"]}
+  ],
+  "units": [
+    {"id":"S-U01","title":"身体乐园","status":"demo_content_pending_textbook_verification"}
+  ],
+  "notes": [
+    "Level S–6: 8 levels × 18 units × 8 stages = 1152 game stages.",
+    "Level 7–9 reserved for advanced curriculum.",
+    "Unit and lesson content must be populated from verified textbook materials."
+  ]
+}
