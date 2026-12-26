@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#8bd8c8">
+  <title>Dino Town｜恐龙小镇</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">🦕</span><div><strong>Dino Town</strong><small>恐龙小镇 · 英语冒险</small></div></div>
+      <div class="top-actions"><span id="progress-pill">⭐ 0</span><button class="sound-btn" id="sound-toggle" aria-label="声音开关">🔊</button></div>
+    </header>
+    <main>
+      <section id="home-screen" class="screen active">
+        <div class="hero">
+          <div class="hero-copy"><span class="eyebrow">WELCOME, LITTLE EXPLORER!</span><h1>欢迎来到<br><em>恐龙小镇</em></h1><p>和恐龙朋友一起玩游戏、学英语！</p><button class="primary-btn" id="start-adventure">开始冒险 <span>➜</span></button></div>
+          <div class="hero-dino" aria-label="可爱恐龙">🦖<span class="sparkle s1">✦</span><span class="sparkle s2">✧</span></div>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">YOUR WORLD</span><h2>探索恐龙小镇</h2></div><span class="level-tag">LEVEL S</span></div>
+        <div class="world-map">
+          <div class="map-cloud cloud-a">☁️</div><div class="map-cloud cloud-b">☁️</div>
+          <div class="map-path"></div>
+          <button class="map-node node-1 unlocked" data-unit="1"><span>🏡</span><b>身体乐园</b><small>Unit 01</small></button>
+          <button class="map-node node-2" data-unit="2"><span>🌳</span><b>颜色森林</b><small>Unit 02</small></button>
+          <button class="map-node node-3" data-unit="3"><span>🏖️</span><b>快乐海滩</b><small>Unit 03</small></button>
+          <button class="map-node node-4" data-unit="4"><span>🎈</span><b>玩具广场</b><small>Unit 04</small></button>
+          <div class="map-footer">更多冒险地点正在等待解锁 ✨</div>
+        </div>
+        <div class="unit-strip"><div><b>Level S · 启蒙冒险</b><small>图片优先 · 听说启蒙 · 快乐探索</small></div><span>1 / 18</span></div>
+      </section>
+
+      <section id="unit-screen" class="screen">
+        <button class="back-btn" id="back-home">← 返回小镇</button>
+        <div class="unit-hero"><div><span class="eyebrow">LEVEL S · UNIT 01</span><h1>身体乐园</h1><p>认识身体部位，帮助 Dino 找回五官！</p></div><div class="unit-mascot">🦕</div></div>
+        <div class="lesson-progress"><div><span id="stage-count">第 1 / 8 关</span><b id="stage-title">听一听</b></div><div class="progress-track"><i id="stage-bar"></i></div></div>
+        <div class="game-card">
+          <div class="game-top"><span id="stage-badge">GAME 01</span><span>🌟 <b id="stage-stars">0</b></span></div>
+          <div id="game-content" class="game-content"></div>
+          <div class="game-feedback" id="feedback" aria-live="polite">准备好了吗？点一点开始吧！</div>
+          <div class="game-controls"><button class="listen-btn" id="listen-btn">🔊 听发音</button><button class="primary-btn" id="next-stage" disabled>继续 <span>➜</span></button></div>
+        </div>
+        <div class="encourage">💛 不怕答错，再试一次就好！</div>
+      </section>
+    </main>
+    <footer>Made for little explorers · Dino Town V1.0 prototype</footer>
+  </div>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
